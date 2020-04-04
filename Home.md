@@ -1,0 +1,3 @@
+Welcome to the archimate.owl wiki!
+The repository contains the output of an experimentation aiming at deriving an ontology in OWL from ArchiMate, in order to be able to import Enterprise Architecture models (though the Open Exchange Format defined by the Open Group) and to be able to reason on it in a way it brings value.
+Let's refer to related LinkedIn articles and future research papers on the topic.
